@@ -1,0 +1,185 @@
+{
+  "info": {
+    "_postman_id": "e9247331-a2a6-4d36-b8fa-c923bf0709aa",
+    "name": "Session5",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52104474",
+    "_collection_link": "https://go.postman.co/collection/52104474-e9247331-a2a6-4d36-b8fa-c923bf0709aa?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Bai 1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/v1/orders/searchByCustomer?customerName=Nguyen",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "orders",
+            "searchByCustomer"
+          ],
+          "query": [
+            {
+              "key": "customerName",
+              "value": "Nguyen"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "bai 2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/v1/orders/sort?sortBy=totalPrice&dir=desc",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "orders",
+            "sort"
+          ],
+          "query": [
+            {
+              "key": "sortBy",
+              "value": "totalPrice"
+            },
+            {
+              "key": "dir",
+              "value": "desc"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "bai 3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/v1/orders/paging?page=0&size=5",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "orders",
+            "paging"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "0"
+            },
+            {
+              "key": "size",
+              "value": "5"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "bai 4",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/v1/orders/high-value",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "orders",
+            "high-value"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "bai 5",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/v1/orders/findAllAndSearch?page=0&size=5",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "orders",
+            "findAllAndSearch"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "0"
+            },
+            {
+              "key": "size",
+              "value": "5"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "bai 6",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/v1/orders/filter?minPrice=300",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "orders",
+            "filter"
+          ],
+          "query": [
+            {
+              "key": "minPrice",
+              "value": "300"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
